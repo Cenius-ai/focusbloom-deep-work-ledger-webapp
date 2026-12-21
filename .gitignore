@@ -1,0 +1,17 @@
+# Runtime
+.env
+focusbloom.db
+focusbloom.db-wal
+focusbloom.db-shm
+
+# Build output
+/focusbloom
+nimcache/
+tests/all_bin
+scripts/.seed_bin
+*.o
+*.exe
+
+# Editor noise
+.DS_Store
+*.swp
